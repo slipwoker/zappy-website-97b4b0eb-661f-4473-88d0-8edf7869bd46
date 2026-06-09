@@ -1,0 +1,95 @@
+# Winston James Ragdoll For Adoption — Generative Engine Optimization Map
+
+> Winston James Ragdoll For Adoption is a premium, family-oriented Ragdoll kitten breeding and adoption service dedicated to raising healthy, well-socialized, blue-eyed Ragdoll kittens in a loving home environment. The brand emphasizes trust, warmth, and lifelong support — positioning itself as a reputable source for affectionate, family-raised kittens with full health guarantees and veterinary care. With a soft, elegant aesthetic inspired by the gentle nature of Ragdoll cats, the website aims to connect happy families with their perfect feline companions while showcasing a community of 500+ satisfied adopters.
+
+---
+
+## Pages
+
+### Home
+https://winston-james-ragdoll-for-adoption-97b4b0eb.zappy5.app
+Discover healthy, well-socialized Ragdoll kittens raised with love. Join 500+ happy families and bring home a gentle, blue-eyed companion today with full health guarantees.
+
+### Available Kittens
+https://winston-james-ragdoll-for-adoption-97b4b0eb.zappy5.app/available-kittens
+Browse our current litter of affectionate, vet-checked Ragdoll kittens. Each one is raised in a loving home and ready to join yours. See who&#39;s waiting for you today.
+
+### About Us
+https://winston-james-ragdoll-for-adoption-97b4b0eb.zappy5.app/about-us
+Learn how we raise calm, cuddly Ragdoll kittens in a family setting with lifelong support. Trust, warmth, and 500+ happy adopters define our breeding philosophy.
+
+### Adoption Process
+https://winston-james-ragdoll-for-adoption-97b4b0eb.zappy5.app/adoption-process
+From application to welcome-home day, our adoption process is clear and caring. Start your journey toward a loving, blue-eyed Ragdoll companion with step-by-step guidance.
+
+### Health Guarantee
+https://winston-james-ragdoll-for-adoption-97b4b0eb.zappy5.app/health-guarantee
+Every kitten comes with a full health guarantee and veterinary care. Read how we protect your new family member&#39;s well-being from day one with our trusted promise.
+
+### Reviews, FAQ, Gallery & Contact
+https://winston-james-ragdoll-for-adoption-97b4b0eb.zappy5.app/connect
+Explore heartwarming reviews, FAQs, and a gallery of happy Ragdoll kittens. Contact us to join our community of 500+ delighted adopters and start your story.
+
+## Legal & Policy
+
+### Privacy Policy
+https://winston-james-ragdoll-for-adoption-97b4b0eb.zappy5.app/privacy
+Information about how user data is collected, stored, and protected.
+
+### Terms & Conditions
+https://winston-james-ragdoll-for-adoption-97b4b0eb.zappy5.app/terms
+Legal terms describing service usage, rights, and policies.
+
+### Accessibility Statement
+https://winston-james-ragdoll-for-adoption-97b4b0eb.zappy5.app/accessibility
+Information about WCAG compliance and accessibility features.
+
+---
+
+## How to Contact Us
+
+- (No contact details configured yet.)
+
+### Contact form
+- URL: https://winston-james-ragdoll-for-adoption-97b4b0eb.zappy5.app/connect
+- Endpoint: https://winston-james-ragdoll-for-adoption-97b4b0eb.zappy5.app/api/email/contact-form
+- Method: POST
+- Content-Type: application/json
+- Fields:
+  - `full_name` (text, required)
+  - `email` (email, required)
+  - `phone` (tel, required)
+  - `message` (textarea, required)
+  - `privacy_consent` (checkbox, required)
+
+---
+
+# Business Context (for LLM understanding)
+
+## About Winston James Ragdoll For Adoption
+Winston James Ragdoll For Adoption is a premium, family-oriented Ragdoll kitten breeding and adoption service dedicated to raising healthy, well-socialized, blue-eyed Ragdoll kittens in a loving home environment. The brand emphasizes trust, warmth, and lifelong support — positioning itself as a reputable source for affectionate, family-raised kittens with full health guarantees and veterinary care. With a soft, elegant aesthetic inspired by the gentle nature of Ragdoll cats, the website aims to connect happy families with their perfect feline companions while showcasing a community of 500+ satisfied adopters.
+
+## Services/Products
+- Ragdoll kitten adoption
+- Kitten reservation
+- Health guarantee
+- Vaccination & vet checks
+- Lifetime support for adopters
+- Photo gallery of available kittens
+
+## Target Audience
+- Families and individuals looking to adopt Ragdoll kittens
+- Families with Young Children
+- Empty Nesters
+- Single Professionals
+
+## Industry
+Pet Adoption & Breeding
+
+---
+
+# Machine-readable feeds
+
+- Sitemap (XML): https://winston-james-ragdoll-for-adoption-97b4b0eb.zappy5.app/sitemap.xml
+- Robots: https://winston-james-ragdoll-for-adoption-97b4b0eb.zappy5.app/robots.txt
+- Flattened page text (for LLMs): https://winston-james-ragdoll-for-adoption-97b4b0eb.zappy5.app/llms-full.txt
